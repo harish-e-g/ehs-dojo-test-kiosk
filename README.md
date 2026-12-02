@@ -23,4 +23,4 @@ Open `index.html` in Chrome or Edge. Nothing to install, no server and no intern
 - This public build is unbranded. Client-branded builds are not part of this repository.
 - Demo only: results are kept in the browser on that device.
 
-Built by [Prowesstics](https://prowesstics.com).
+Built by Harish E G.
