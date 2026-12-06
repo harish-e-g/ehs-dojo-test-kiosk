@@ -1,17 +1,18 @@
 # EHS Dojo Test Kiosk
 
-A touch-screen safety test for an EHS training centre. A trainee enters their name, answers a short shuffled set of questions, has a photo taken, and receives a personal certificate with a QR code.
+A touch-screen Environment Validation test for an EHS training centre. A trainee enters their name, answers a short shuffled set of questions, has a photo taken, and receives a personal certificate with a QR code.
 
 **Live demo:** https://harish-e-g.github.io/ehs-dojo-test-kiosk/
 
 ## What it does
 
-- 20 safety questions, shuffled for every attempt
+- 15 environment validation questions, asked in a new order for every attempt
+- Floating shapes on the home screen that animate on every PC, including Windows kiosks with animation effects turned off
 - Name entry with an on-screen keyboard
 - Instant score with a result level
 - Photo from the device camera, with a file-upload fallback
 - Certificate composed on screen, with a QR code carrying its details
-- Settings for questions per round and the certificate text
+- Settings for questions per test and the certificate text
 - Works in landscape (kiosk) and portrait (phone)
 
 ## How to run
