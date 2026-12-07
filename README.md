@@ -60,3 +60,6 @@ Built by Harish E G.
 - QR code and certificate download page removed; certificates are saved on the kiosk.
 - Photo screen fits smaller kiosk screens; buttons aligned with their text; test-appropriate wording.
 - Certificate of Environment Training, issued by Plant Environment Control Engineer, CPTO Ford India.
+
+## Version 1.3.6
+- New, larger Bill Ford portrait on the home page.
