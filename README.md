@@ -44,3 +44,8 @@ Built by Harish E G.
 
 ## Version 1.3.1
 - Smaller Bill Ford portrait; topic tiles on the home page; score by topic on the certificate page.
+
+## Version 1.3.2
+- QR code opens certificate.html (this site), where the certificate can be downloaded as PDF or image.
+- 100% carbon-free electricity question, certificate issued by the Plant Environment Control Engineer, centred certificate layout, page bleed fixed.
+- Renamed to Plant Environment - CPTO, Ford India.
