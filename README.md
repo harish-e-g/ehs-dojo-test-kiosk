@@ -55,3 +55,8 @@ Built by Harish E G.
 
 ## Version 1.3.4
 - Redesigned level ribbon on the certificate.
+
+## Version 1.3.5
+- QR code and certificate download page removed; certificates are saved on the kiosk.
+- Photo screen fits smaller kiosk screens; buttons aligned with their text; test-appropriate wording.
+- Certificate of Environment Training, issued by Plant Environment Control Engineer, CPTO Ford India.
