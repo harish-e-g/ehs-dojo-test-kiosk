@@ -2704,7 +2704,7 @@ async function drawCert(){const c=$('certCanvas'),x=c.getContext('2d'),W=2000,H=
  drawQR(x,S.qr,W-440-95,by+80,190,INK);x.font='500 24px Avenir';x.fillText('Scan to download',W-440,by+305);
  // footer: date, seal, signature
  const fy=1150;x.textAlign='left';x.font='700 34px Avenir';x.fillText(S.date,250,fy);x.strokeStyle=INK;x.lineWidth=2;x.beginPath();x.moveTo(250,fy+20);x.lineTo(610,fy+20);x.stroke();x.font='500 28px Avenir';x.fillText('Date',250,fy+60);
- x.textAlign='right';x.font='500 28px Avenir';x.fillText('Issued by',W-250,fy-28);x.font='700 34px Avenir';x.fillText(cfg.sign,W-250,fy+14);
+ x.textAlign='right';x.font='500 28px Avenir';x.fillText('Issued by',W-250,fy-28);x.font='700 34px Avenir';x.fillText(cfg.sign,W-250,fy+14);x.font='500 28px Avenir';x.fillText('CPTO Ford India',W-250,fy+54);
  const sx=W/2,sy=fy-25;x.fillStyle=GOLD;x.beginPath();for(let k=0;k<48;k++){const r=k%2?90:106,a=k*Math.PI/24;x.lineTo(sx+r*Math.cos(a),sy+r*Math.sin(a))}x.closePath();x.fill();x.fillStyle='#FFFDF7';x.beginPath();x.arc(sx,sy,76,0,7);x.fill();x.strokeStyle=GOLD;x.lineWidth=3;x.beginPath();x.arc(sx,sy,67,0,7);x.stroke();
  x.fillStyle=INK;x.textAlign='center';x.font='700 44px Avenir';x.fillText(S.score+'/'+S.qs.length,sx,sy+6);x.font='700 17px Avenir';x.fillText('CPTO',sx,sy+34);
  x.font='500 24px Avenir';x.fillText('Certificate no. '+S.no+'   |   Employee ID '+S.eid,W/2,1258)}

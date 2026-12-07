@@ -49,3 +49,6 @@ Built by Harish E G.
 - QR code opens certificate.html (this site), where the certificate can be downloaded as PDF or image.
 - 100% carbon-free electricity question, certificate issued by the Plant Environment Control Engineer, centred certificate layout, page bleed fixed.
 - Renamed to Plant Environment - CPTO, Ford India.
+
+## Version 1.3.3
+- Certificate issuer line followed by CPTO Ford India.
