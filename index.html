@@ -2692,10 +2692,17 @@ async function drawCert(){const c=$('certCanvas'),x=c.getContext('2d'),W=2000,H=
  else if(cfg.brand){x.fillStyle=INK;x.font='700 64px Avenir';x.fillText(cfg.brand,W/2,262);ty=395}
  x.fillStyle=INK;x.font='700 92px Avenir';x.fillText('Certificate of Environment Awareness',W/2,ty);
  x.fillStyle=GRN;x.font='700 34px Avenir';x.fillText(cfg.org+' '+YEAR,W/2,ty+52);x.fillStyle=INK;x.font='500 28px Avenir';if(cfg.spons)x.fillText(cfg.spons,W/2,ty+94);
- const ry=ty+122;x.fillStyle=GOLD;x.beginPath();x.moveTo(W/2-330,ry);x.lineTo(W/2+330,ry);x.lineTo(W/2+296,ry+36);x.lineTo(W/2+330,ry+72);x.lineTo(W/2-330,ry+72);x.lineTo(W/2-296,ry+36);x.closePath();x.fill();
- x.fillStyle=INK;x.font='700 44px Avenir';x.fillText(S.tier+' '+YEAR,W/2,ry+51);
+ const ry=ty+118;{const lab=S.tier+' '+YEAR;x.font='700 40px Avenir';const tw=x.measureText(lab).width,hw=tw/2+110,h=76,cy=ry+h/2,n=26,tl=70;
+ // folded tails behind the band
+ x.fillStyle='#7A5A14';for(const sgn of[-1,1]){const ex=W/2+sgn*hw;x.beginPath();x.moveTo(ex-sgn*24,ry+14);x.lineTo(ex+sgn*tl,ry+14);x.lineTo(ex+sgn*(tl-n),cy+7);x.lineTo(ex+sgn*tl,ry+h+14);x.lineTo(ex-sgn*24,ry+h+14);x.closePath();x.fill();
+  x.fillStyle='#5E450E';x.beginPath();x.moveTo(ex-sgn*24,ry+h);x.lineTo(ex,ry+h);x.lineTo(ex-sgn*24,ry+h+14);x.closePath();x.fill();x.fillStyle='#7A5A14'}
+ // main band
+ const gg=x.createLinearGradient(0,ry,0,ry+h);gg.addColorStop(0,'#D9B864');gg.addColorStop(.45,'#C29A3E');gg.addColorStop(1,'#9E7724');x.fillStyle=gg;x.fillRect(W/2-hw+24,ry,2*hw-48,h);
+ x.fillStyle='rgba(255,255,255,.28)';x.fillRect(W/2-hw+24,ry+3,2*hw-48,2);
+ x.strokeStyle='rgba(255,248,225,.75)';x.lineWidth=1.6;x.setLineDash([7,6]);x.beginPath();x.moveTo(W/2-hw+40,ry+9);x.lineTo(W/2+hw-40,ry+9);x.moveTo(W/2-hw+40,ry+h-9);x.lineTo(W/2+hw-40,ry+h-9);x.stroke();x.setLineDash([]);
+ x.fillStyle='#2A1E05';x.fillText(lab,W/2,cy+14)}
  // photo, name, QR in one band
- const ph=await loadImg(S.photo),by=ry+92;const cx=W/2,maxw=880;
+ const ph=await loadImg(S.photo),by=ry+104;const cx=W/2,maxw=880;
  if(ph){const px=440,py=by+175,r=128;x.save();x.beginPath();x.arc(px,py,r,0,7);x.clip();x.drawImage(ph,px-r,py-r,2*r,2*r);x.restore();x.strokeStyle=GOLD;x.lineWidth=9;x.beginPath();x.arc(px,py,r+8,0,7);x.stroke();x.strokeStyle=INK;x.lineWidth=2.5;x.beginPath();x.arc(px,py,r+20,0,7);x.stroke()}
  x.fillStyle=INK;x.textAlign='center';x.font='500 38px Avenir';x.fillText('This is proudly presented to',cx,by+50);
  let fs=112;x.font='700 '+fs+'px Avenir';while(x.measureText(S.name).width>maxw&&fs>56){fs-=4;x.font='700 '+fs+'px Avenir'}x.fillText(S.name,cx,by+178);

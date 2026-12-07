@@ -52,3 +52,6 @@ Built by Harish E G.
 
 ## Version 1.3.3
 - Certificate issuer line followed by CPTO Ford India.
+
+## Version 1.3.4
+- Redesigned level ribbon on the certificate.
