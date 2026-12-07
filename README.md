@@ -35,3 +35,9 @@ Built by Harish E G.
 - Uniform portrait panel on every screen after home.
 - All quotes from Henry Ford's My Life and Work (1922): one per screen, and 15 different ones per test from a pool of 19.
 - Certificate and confirm screens re-laid out.
+
+## Version 1.3.0
+- Pass mark 75% (12 of 15) for a certificate; "Almost there" screen below it.
+- Repeated bin question replaced with an oil spill question.
+- Renamed to Environment, CPTO, Ford India; footer removed.
+- Bill Ford hero portrait on the first and last pages; Henry Ford secondary there.
