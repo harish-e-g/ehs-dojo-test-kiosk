@@ -2701,7 +2701,7 @@ async function drawCert(){const c=$('certCanvas'),x=c.getContext('2d'),W=2000,H=
  x.fillStyle=INK;x.textAlign='center';x.font='700 44px Avenir';x.fillText(S.score+'/'+S.qs.length,sx,sy+6);x.font='700 17px Avenir';x.fillText('CPTO',sx,sy+34);
  x.font='500 24px Avenir';x.fillText('Certificate no. '+S.no+'   |   Employee ID '+S.eid,W/2,1258)}
 
-async function certScreen(){stopCam();const d=new Date();S.date=d.toLocaleDateString('en-GB',{day:'2-digit',month:'long',year:'numeric'});const k=store.get('count',0)+1;store.set('count',k);S.no='ENV-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(k).padStart(4,'0');
+async function certScreen(){stopCam();const d=new Date();S.date=d.toLocaleDateString('en-GB',{day:'2-digit',month:'long',year:'numeric'});const k=store.get('count',0)+1;store.set('count',k);S.no='ENV-'+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(d.getHours()).padStart(2,'0')+String(d.getMinutes()).padStart(2,'0')+String(d.getSeconds()).padStart(2,'0');
  
  drawBreak();$('cName').textContent=S.name.split(' ')[0];$('saveNote').textContent='';show('s-cert');await drawCert()}
 $('bSave').onclick=async()=>{const c=$('certCanvas'),name='ENV_Certificate_'+S.name.replace(/\s+/g,'_')+'.png';const blob=await new Promise(r=>c.toBlob(r,'image/png'));let done=false;
