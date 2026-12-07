@@ -41,3 +41,6 @@ Built by Harish E G.
 - Repeated bin question replaced with an oil spill question.
 - Renamed to Environment, CPTO, Ford India; footer removed.
 - Bill Ford hero portrait on the first and last pages; Henry Ford secondary there.
+
+## Version 1.3.1
+- Smaller Bill Ford portrait; topic tiles on the home page; score by topic on the certificate page.
