@@ -25,3 +25,8 @@ Open `index.html` in Chrome or Edge. Nothing to install, no server and no intern
 - Demo only: results are kept in the browser on that device.
 
 Built by Harish E G.
+
+## Version 1.2.0
+- Back button on the details screen, and a check-your-details screen before the test starts.
+- Henry Ford portrait on the home screen; watercolour portrait in its own panel on every other screen, with rotating quotes from Henry Ford, Henry Ford II and Bill Ford.
+- Answers in a 2 x 2 grid, darker text, and a "Powered by Prowesstics" footer badge.
