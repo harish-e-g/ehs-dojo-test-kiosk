@@ -30,3 +30,8 @@ Built by Harish E G.
 - Back button on the details screen, and a check-your-details screen before the test starts.
 - Henry Ford portrait on the home screen; watercolour portrait in its own panel on every other screen, with rotating quotes from Henry Ford, Henry Ford II and Bill Ford.
 - Answers in a 2 x 2 grid, darker text, and a "Powered by Prowesstics" footer badge.
+
+## Version 1.2.1
+- Uniform portrait panel on every screen after home.
+- All quotes from Henry Ford's My Life and Work (1922): one per screen, and 15 different ones per test from a pool of 19.
+- Certificate and confirm screens re-laid out.
